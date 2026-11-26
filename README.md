@@ -1,25 +1,24 @@
 <!-- ═══════════════════════════════════════════════════════════════
-     YIHUNE BELAY SEBSIBE — Software Engineer | Full-Stack Developer | Technology Entrepreneur
-     Brand Identity: Premium Dark Navy & Electric Blue • Real-Time Animated Motion
+     YIHUNE BELAY SEBSIBE — Software Engineer | Full-Stack Developer | Tech Founder
 ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- HERO BANNER WITH ANIMATED MOTION BRANDING -->
+<!-- UNIFIED HERO & PROFILE HEADER -->
 <a href="https://yihune-software.vercel.app/" target="_blank">
-  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/header.svg" width="100%" alt="Yihune Belay — Software Engineer & Technology Entrepreneur" />
+  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/header.svg" width="100%" alt="Yihune Belay Sebsibe — Software Engineer & Tech Founder" />
 </a>
 
 <br/><br/>
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://github.com/yihune1234">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Architect+%7C+Tech+Founder;Building+High-Impact+Web+Platforms+%26+Mobile+Ecosystems;Founder+%26+Lead+Engineer+%40+Ariiti+Technologies;B.Sc.+Software+Engineering+Student+%40+Haramaya+University;TypeScript+%E2%80%A2+React+%E2%80%A2+React+Native+%E2%80%A2+Next.js;NestJS+%E2%80%A2+Django+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Clean+Architecture+%E2%80%A2+High+Performance+%E2%80%A2+Global+Ready" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Architect+%7C+Tech+Founder;Building+High-Impact+Web+Platforms+%26+Mobile+Ecosystems;Founder+%26+Lead+Engineer+%40+Ariiti+Technologies;B.Sc.+Software+Engineering+Student+%40+Haramaya+University;TypeScript+%E2%80%A2+React+%E2%80%A2+React+Native+%E2%80%A2+Next.js;NestJS+%E2%80%A2+Django+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL" alt="Typing Animation" />
 </a>
 
 <br/><br/>
 
-<!-- QUICK ACTION HUD BADGES -->
+<!-- QUICK ACTION BADGES -->
 [![Live Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-yihune--software.vercel.app-00D2FF?style=for-the-badge&logo=vercel&logoColor=040914&labelColor=071126)](https://yihune-software.vercel.app/)
 &nbsp;
 [![Hire Me](https://img.shields.io/badge/⚡_EMAIL-yihunebelay859-0066FF?style=for-the-badge&logo=gmail&logoColor=fff&labelColor=071126)](mailto:yihunebelay859@gmail.com)
@@ -34,13 +33,6 @@
 
 <br/>
 
-<!-- REAL TELEMETRY BADGES -->
-[![Verified Commits](https://img.shields.io/badge/VERIFIED_ACTIVITY-2,855+_COMMITS-00FFC2?style=flat-square&logo=git&logoColor=00FFC2&labelColor=071126)](https://github.com/yihune1234)
-&nbsp;
-[![Public Repositories](https://img.shields.io/badge/REPOSITORIES-23_PUBLIC-00D2FF?style=flat-square&logo=github&logoColor=00D2FF&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![Status](https://img.shields.io/badge/STATUS-AVAILABLE_FOR_HIRE-22C55E?style=flat-square&logo=statuspage&logoColor=22C55E&labelColor=071126)](mailto:yihunebelay859@gmail.com)
-&nbsp;
 [![Profile Views](https://komarev.com/ghpvc/?username=yihune1234&label=PROFILE+VIEWS&color=00D2FF&style=flat-square&labelColor=071126)](https://github.com/yihune1234)
 
 </div>
@@ -49,19 +41,7 @@
 
 ---
 
-### 👨‍💻 &nbsp;Executive Summary & Engineering DNA (First-View Motion Branding)
-
-<div align="center">
-  <a href="https://yihune-software.vercel.app/" target="_blank">
-    <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/profile-card.svg" width="100%" alt="Yihune Belay Sebsibe - Executive Engineering Profile with Motion HUD" />
-  </a>
-</div>
-
-<br/>
-
----
-
-### 💻 &nbsp;Interactive Developer Console & Real-Time Telemetry
+### 💻 &nbsp;Developer Console
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/terminal.svg" width="100%" alt="Developer Terminal Session" />
@@ -71,7 +51,7 @@
 
 ---
 
-### 🌟 &nbsp;Featured Engineering Projects (Real Repositories & Deployments)
+### 🌟 &nbsp;Featured Projects
 
 <table width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
@@ -114,8 +94,8 @@
       <p><a href="https://github.com/yihune1234/Pharmacy-Management-System-"><strong>Explore Pharmacy Repository ➔</strong></a></p>
     </td>
     <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3>🌐 <a href="https://yihune-software.vercel.app/">Official Interactive Developer Portfolio</a></h3>
-      <p><em>Personal Brand / Production Web Application</em></p>
+      <h3>🌐 <a href="https://yihune-software.vercel.app/">Interactive Developer Portfolio</a></h3>
+      <p><em>Deployed Web Application</em></p>
       <p>Modern developer web platform engineered with TypeScript, React 18, Tailwind CSS, responsive animations, interactive showcases, and live deployments on Vercel &amp; Render.</p>
       <p>
         <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -156,7 +136,7 @@
 
 ---
 
-### 🛠️ &nbsp;Technical Competencies & Stack
+### 🛠️ &nbsp;Technical Stack
 
 <table width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
@@ -240,7 +220,7 @@
 
 ---
 
-### 🏗️ &nbsp;Full-Stack Architectural Flow
+### 🏗️ &nbsp;System Architecture
 
 ```mermaid
 flowchart TD
@@ -289,33 +269,9 @@ flowchart TD
 
 ---
 
-### 📊 &nbsp;GitHub Analytics & Live Activity (Real Data & Motion Heatmap)
+### 📊 &nbsp;GitHub Analytics & Activity
 
 <div align="center">
-
-<!-- AT A GLANCE AUTHENTIC METRICS -->
-<table width="100%" border="0" cellpadding="8" cellspacing="0">
-  <tr>
-    <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#00FFC2; margin:0;">2,855+</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Verified Commits &amp; Activity</p>
-    </td>
-    <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#00D2FF; margin:0;">23</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Public Repositories</p>
-    </td>
-    <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#38BDF8; margin:0;">103+</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Active Coding Days</p>
-    </td>
-    <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#22C55E; margin:0;">⚡ Live</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Open to Opportunities</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
 
 <!-- DUAL STATS CARDS -->
 <table border="0" cellpadding="0" cellspacing="0">
@@ -332,9 +288,9 @@ flowchart TD
 
 <br/><br/>
 
-<!-- GITHUB CONTRIBUTION HEATMAP WITH ANIMATED MOTION RUNNER -->
+<!-- GITHUB CONTRIBUTION HEATMAP -->
 <div style="overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; border-radius: 10px; margin: 0 auto;">
-  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/snake.svg" width="100%" style="min-width: 760px; max-width: 870px; display: block;" alt="GitHub Contribution Heatmap with Animated Motion" />
+  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/snake.svg" width="100%" style="min-width: 760px; max-width: 870px; display: block;" alt="GitHub Contribution Heatmap" />
 </div>
 
 </div>
@@ -343,7 +299,7 @@ flowchart TD
 
 ---
 
-### 🎯 &nbsp;Current Focus & 2026 Engineering Goals
+### 🎯 &nbsp;Current Focus & 2026 Goals
 
 <table width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
