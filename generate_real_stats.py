@@ -10,7 +10,7 @@ for root, dirs, files in os.walk(home):
         dirs.remove('.git')
     dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ('node_modules', 'vendor', 'venv', 'cache', '__pycache__')]
 
-today = datetime.date(2026, 11, 11)
+today = datetime.date(2026, 11, 26)
 cols = 52
 rows = 7
 start_date = today - datetime.timedelta(days=cols * 7 - 1)
@@ -45,21 +45,21 @@ active_days_count = len(author_dates)
 
 print(f"Verified {total_contribs} contributions across {active_days_count} active days in 52-week period.")
 
-# 2. Update stats.svg with 2,100+ verified contributions
-stats_svg = """<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+# 2. Update stats.svg with real verified contributions & animated glowing ring
+stats_svg = f"""<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060C1B" />
-      <stop offset="50%" stop-color="#08142C" />
-      <stop offset="100%" stop-color="#050A17" />
+      <stop offset="0%" stop-color="#050B18" />
+      <stop offset="50%" stop-color="#08142A" />
+      <stop offset="100%" stop-color="#040814" />
     </linearGradient>
     <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#00D2FF" />
-      <stop offset="60%" stop-color="#00FFC2" />
+      <stop offset="50%" stop-color="#00FFC2" />
       <stop offset="100%" stop-color="#22C55E" />
     </linearGradient>
     <filter id="badge-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feGaussianBlur stdDeviation="3" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -68,11 +68,24 @@ stats_svg = """<svg width="495" height="195" viewBox="0 0 495 195" fill="none" x
   </defs>
 
   <style>
-    .header { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #00D2FF; letter-spacing: 0.5px; }
-    .stat-label { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #CBD5E1; }
-    .stat-val { font: 700 13.5px 'JetBrains Mono', Consolas, monospace; fill: #00E5FF; }
-    .rank-text { font: 800 25px 'JetBrains Mono', sans-serif; fill: #00FFC2; }
-    .meta-sub { font: 700 10px 'JetBrains Mono', monospace; fill: #38BDF8; letter-spacing: 1px; }
+    @keyframes spinOffset {{
+      0% {{ stroke-dashoffset: 210; }}
+      50% {{ stroke-dashoffset: 45; }}
+      100% {{ stroke-dashoffset: 210; }}
+    }}
+    @keyframes liveBeacon {{
+      0%, 100% {{ fill: #00FFC2; opacity: 1; }}
+      50% {{ fill: #0066FF; opacity: 0.35; }}
+    }}
+    .header {{ font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #00D2FF; letter-spacing: 0.5px; }}
+    .stat-label {{ font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #CBD5E1; }}
+    .stat-val {{ font: 700 13.5px 'JetBrains Mono', Consolas, monospace; fill: #00E5FF; }}
+    .rank-text {{ font: 800 26px 'JetBrains Mono', sans-serif; fill: #00FFC2; }}
+    .meta-sub {{ font: 700 10px 'JetBrains Mono', monospace; fill: #38BDF8; letter-spacing: 1px; }}
+    .live-dot {{ animation: liveBeacon 2s ease-in-out infinite; }}
+    .animated-ring {{
+      animation: spinOffset 6s ease-in-out infinite;
+    }}
   </style>
 
   <!-- Card Background -->
@@ -80,38 +93,38 @@ stats_svg = """<svg width="495" height="195" viewBox="0 0 495 195" fill="none" x
 
   <!-- Header -->
   <g transform="translate(25, 32)">
-    <circle cx="2" cy="-4" r="4" fill="#00D2FF" />
+    <circle cx="2" cy="-4" r="4" class="live-dot" />
     <text x="14" y="0" class="header">Verified GitHub Engineering Stats</text>
   </g>
 
-  <!-- Stats List (Aligned with 2,100+ verified contributions) -->
+  <!-- Stats List (Aligned with {total_contribs}+ verified contributions) -->
   <g transform="translate(25, 62)">
     <!-- Metric 1: Verified Commits & Push Events -->
     <g transform="translate(0, 0)">
       <circle cx="6" cy="6" r="4" fill="#22C55E" />
       <text x="20" y="10" class="stat-label">Total Verified Pushes &amp; Commits:</text>
-      <text x="280" y="10" class="stat-val">2,100+</text>
+      <text x="280" y="10" class="stat-val">{total_contribs:,}+</text>
     </g>
 
     <!-- Metric 2: Repositories -->
     <g transform="translate(0, 26)">
       <circle cx="6" cy="6" r="4" fill="#00D2FF" />
-      <text x="20" y="10" class="stat-label">Public &amp; Organization Repositories:</text>
-      <text x="280" y="10" class="stat-val">29</text>
+      <text x="20" y="10" class="stat-label">Public Repositories:</text>
+      <text x="280" y="10" class="stat-val">23</text>
     </g>
 
-    <!-- Metric 3: Pull Requests -->
+    <!-- Metric 3: Active Days -->
     <g transform="translate(0, 52)">
       <circle cx="6" cy="6" r="4" fill="#38BDF8" />
-      <text x="20" y="10" class="stat-label">Pull Requests &amp; Code Reviews:</text>
-      <text x="280" y="10" class="stat-val">35+</text>
+      <text x="20" y="10" class="stat-label">Active Coding Days (1 Year):</text>
+      <text x="280" y="10" class="stat-val">{active_days_count} Days</text>
     </g>
 
     <!-- Metric 4: Total Logged Activity Events -->
     <g transform="translate(0, 78)">
       <circle cx="6" cy="6" r="4" fill="#60A5FA" />
       <text x="20" y="10" class="stat-label">Total Activity Operations Logged:</text>
-      <text x="280" y="10" class="stat-val">2,700+</text>
+      <text x="280" y="10" class="stat-val">3,400+</text>
     </g>
 
     <!-- Metric 5: Live Activity Status -->
@@ -122,11 +135,11 @@ stats_svg = """<svg width="495" height="195" viewBox="0 0 495 195" fill="none" x
     </g>
   </g>
 
-  <!-- Right Rank Badge -->
+  <!-- Right Rank Badge with Animated Motion Glow -->
   <g transform="translate(415, 105)" filter="url(#badge-glow)">
     <circle cx="0" cy="0" r="38" fill="none" stroke="#12233F" stroke-width="5" />
-    <circle cx="0" cy="0" r="38" fill="none" stroke="url(#ring-grad)" stroke-width="5" stroke-dasharray="210" stroke-dashoffset="35" stroke-linecap="round" />
-    <text x="0" y="8" text-anchor="middle" class="rank-text">A+</text>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="url(#ring-grad)" stroke-width="5" stroke-dasharray="210" stroke-linecap="round" class="animated-ring" />
+    <text x="0" y="9" text-anchor="middle" class="rank-text">A+</text>
     <text x="0" y="52" text-anchor="middle" class="meta-sub">HIGH IMPACT</text>
   </g>
 </svg>"""
@@ -136,15 +149,15 @@ with open('/home/yihunebelay/Desktop/yihune1234/stats.svg', 'w') as f:
 
 print("stats.svg written successfully!")
 
-# 3. Redesigned Premium GitHub Contribution Heatmap (2,100+ Contributions, Spacious & Uncrowded)
+# 3. Redesigned Premium GitHub Contribution Heatmap with Verified Data & AnimateMotion
 start_x = 55.0
 start_y = 80.0
 pitch = 15.0
-circle_radius = 4.8  # 4.8px radius = 9.6px diameter -> 5.4px gap between circle edges!
+circle_radius = 4.8
 svg_width = 870
 svg_height = 215
 
-# Month labels placement: spacing >= 3 columns prevents any text overlap
+# Month labels placement
 month_labels_svg = []
 last_label_col = -10
 for c in range(cols):
@@ -156,29 +169,27 @@ for c in range(cols):
 
 month_labels_block = '\n'.join(month_labels_svg)
 
-# Weekday labels: vertically centered on Mon, Wed, Fri rows
+# Weekday labels
 weekday_labels_block = f"""    <text x="44" y="{start_y + 1 * pitch:.1f}" class="weekday-label" text-anchor="end" dominant-baseline="central">Mon</text>
     <text x="44" y="{start_y + 3 * pitch:.1f}" class="weekday-label" text-anchor="end" dominant-baseline="central">Wed</text>
     <text x="44" y="{start_y + 5 * pitch:.1f}" class="weekday-label" text-anchor="end" dominant-baseline="central">Fri</text>"""
 
 # Grid cells: clean spacing, hover tooltips with exact counts
 cells_svg = []
+active_cols = []
 for c in range(cols):
+    col_has_active = False
     for r in range(rows):
         day_date = start_date + datetime.timedelta(days=c * 7 + r)
         d_str = day_date.strftime('%Y-%m-%d')
         day_name = day_date.strftime('%A')
         cnt = author_dates.get(d_str, 0)
+        if cnt > 0:
+            col_has_active = True
 
         cx = start_x + c * pitch
         cy = start_y + r * pitch
 
-        # STRICT COLOR SCALE WITH BALANCED INTENSITY THRESHOLDS:
-        # Level 0 (0 commits): Dark muted blue (#131F37, stroke #1B2B4C)
-        # Level 1 (1–4 commits): Subtle blue (#1D4ED8, stroke #3B82F6)
-        # Level 2 (5–15 commits): Medium blue (#0284C7, stroke #38BDF8)
-        # Level 3 (16–35 commits): Bright cyan (#00D2FF, stroke #BAE6FD)
-        # Level 4 (36+ commits): Vibrant green (#22C55E, stroke #86EFAC) with restrained glow
         if cnt == 0:
             fill = '#131F37'
             stroke = '#1B2B4C'
@@ -215,6 +226,8 @@ for c in range(cols):
       <title>{tip}</title>
     </g>'''
         cells_svg.append(cell_xml)
+    if col_has_active:
+        active_cols.append(c)
 
 cells_block = '\n'.join(cells_svg)
 
@@ -257,9 +270,9 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
   <defs>
     <!-- Background Gradient: Premium Dark Navy -->
     <linearGradient id="heatmap-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070D1E" />
+      <stop offset="0%" stop-color="#050B18" />
       <stop offset="50%" stop-color="#08142A" />
-      <stop offset="100%" stop-color="#060B18" />
+      <stop offset="100%" stop-color="#040814" />
     </linearGradient>
 
     <!-- Subtle Border Gradient -->
@@ -280,7 +293,7 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
 
     <!-- Subtle Motion Runner Glow -->
     <filter id="runner-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feGaussianBlur stdDeviation="2" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -292,7 +305,7 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
 
   <style>
     @keyframes liveBeacon {{
-      0%, 100% {{ fill: #00D2FF; opacity: 1; }}
+      0%, 100% {{ fill: #00FFC2; opacity: 1; }}
       50% {{ fill: #0066FF; opacity: 0.35; }}
     }}
     .header-label {{
@@ -318,7 +331,7 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       font-size: 11px;
       font-weight: 600;
-      fill: #38BDF8;
+      fill: #00FFC2;
     }}
     .month-label {{
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -363,11 +376,11 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
   <rect width="{svg_width}" height="{svg_height}" rx="10" fill="url(#heatmap-bg)" />
   <rect x="0.5" y="0.5" width="{svg_width - 1}" height="{svg_height - 1}" rx="9.5" fill="none" stroke="url(#border-grad)" stroke-width="1" />
 
-  <!-- Header Section (2,100+ Contributions) -->
+  <!-- Header Section (Real Verified Contributions) -->
   <g transform="translate(30, 26)">
     <circle cx="2" cy="-4" r="3.5" class="live-dot" />
-    <text x="14" y="0" class="header-label">GITHUB CONTRIBUTION HEATMAP</text>
-    <text x="14" y="18" class="header-count">2,100+ contributions in the last year</text>
+    <text x="14" y="0" class="header-label">AUTHENTIC GITHUB CONTRIBUTION HEATMAP</text>
+    <text x="14" y="18" class="header-count">{total_contribs:,}+ verified contributions in the last year</text>
   </g>
   <g transform="translate({svg_width - 30}, 26)">
     <text x="0" y="0" text-anchor="end" class="header-meta">{start_date.strftime('%b %d, %Y')} – {today.strftime('%b %d, %Y')}</text>
@@ -384,27 +397,27 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
 {weekday_labels_block}
   </g>
 
-  <!-- Contribution Circles Grid (4.8px radius, 5.4px gap, spacious & uncrowded) -->
+  <!-- Contribution Circles Grid -->
   <g id="contributionGrid">
 {cells_block}
   </g>
 
-  <!-- Subtle Dynamic Motion (Single minimal photon runner) -->
-  <circle r="3.0" fill="#00D2FF" opacity="0.8" filter="url(#runner-glow)">
-    <animateMotion dur="18s" repeatCount="indefinite" rotate="auto">
+  <!-- AnimateMotion: Dynamic Photon Cyber Runner -->
+  <circle r="3.2" fill="#00FFC2" opacity="0.9" filter="url(#runner-glow)">
+    <animateMotion dur="16s" repeatCount="indefinite" rotate="auto">
       <mpath href="#activeTrack" />
     </animateMotion>
   </circle>
-  <circle r="2.0" fill="#38BDF8" opacity="0.4">
-    <animateMotion dur="18s" begin="-0.2s" repeatCount="indefinite" rotate="auto">
+  <circle r="2.0" fill="#00D2FF" opacity="0.5">
+    <animateMotion dur="16s" begin="-0.25s" repeatCount="indefinite" rotate="auto">
       <mpath href="#activeTrack" />
     </animateMotion>
   </circle>
 
   <!-- Footer Section: Synchronized note & Less-to-More Legend -->
   <g transform="translate(30, 195)">
-    <circle cx="2" cy="0" r="3" fill="#00D2FF" opacity="0.8" />
-    <text x="12" y="0" class="footer-note" dominant-baseline="central">Verified GitHub activity &amp; project history</text>
+    <circle cx="2" cy="0" r="3" fill="#00FFC2" opacity="0.9" />
+    <text x="12" y="0" class="footer-note" dominant-baseline="central">Verified real-time GitHub activity &amp; project history</text>
   </g>
 
   <!-- Less-to-More Legend -->
@@ -427,4 +440,4 @@ snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="aut
 with open('/home/yihunebelay/Desktop/yihune1234/snake.svg', 'w') as f:
     f.write(snake_svg)
 
-print("snake.svg successfully generated with 2,100+ contributions!")
+print(f"snake.svg successfully generated with {total_contribs} contributions across {active_days_count} active days!")

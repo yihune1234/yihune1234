@@ -1,12 +1,12 @@
 <!-- ═══════════════════════════════════════════════════════════════
-     YIHUNE BELAY — Software Engineer | Full-Stack Developer | Technology Entrepreneur
-     Brand Identity: Premium Dark Navy & Electric Blue
+     YIHUNE BELAY SEBSIBE — Software Engineer | Full-Stack Developer | Technology Entrepreneur
+     Brand Identity: Premium Dark Navy & Electric Blue • Real-Time Animated Motion
 ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- HERO BANNER -->
-<a href="https://myportfolio-1-01m7.onrender.com/" target="_blank">
+<!-- HERO BANNER WITH ANIMATED MOTION BRANDING -->
+<a href="https://yihune-software.vercel.app/" target="_blank">
   <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/header.svg" width="100%" alt="Yihune Belay — Software Engineer & Technology Entrepreneur" />
 </a>
 
@@ -14,17 +14,17 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://github.com/yihune1234">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Developer+%7C+Tech+Entrepreneur;Building+High-Impact+Web+Platforms+%26+Mobile+Ecosystems;Founder+%26+Lead+Engineer+%40+Ariiti+Technologies;TypeScript+%E2%80%A2+React+%E2%80%A2+React+Native+%E2%80%A2+Next.js;NestJS+%E2%80%A2+Django+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Clean+Architecture+%E2%80%A2+High+Performance+%E2%80%A2+Global+Ready" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Architect+%7C+Tech+Founder;Building+High-Impact+Web+Platforms+%26+Mobile+Ecosystems;Founder+%26+Lead+Engineer+%40+Ariiti+Technologies;B.Sc.+Software+Engineering+Student+%40+Haramaya+University;TypeScript+%E2%80%A2+React+%E2%80%A2+React+Native+%E2%80%A2+Next.js;NestJS+%E2%80%A2+Django+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Clean+Architecture+%E2%80%A2+High+Performance+%E2%80%A2+Global+Ready" alt="Typing Animation" />
 </a>
 
 <br/><br/>
 
 <!-- QUICK ACTION HUD BADGES -->
-[![Live Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-myportfolio--onrender-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=040914&labelColor=071126)](https://myportfolio-1-01m7.onrender.com/)
+[![Live Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-yihune--software.vercel.app-00D2FF?style=for-the-badge&logo=vercel&logoColor=040914&labelColor=071126)](https://yihune-software.vercel.app/)
 &nbsp;
 [![Hire Me](https://img.shields.io/badge/⚡_EMAIL-yihunebelay859-0066FF?style=for-the-badge&logo=gmail&logoColor=fff&labelColor=071126)](mailto:yihunebelay859@gmail.com)
 &nbsp;
-[![Ariiti Tech](https://img.shields.io/badge/🏢_ORGANIZATION-Ariiti_Technologies-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=071126)](https://github.com/AriitiTech)
+[![Ariiti Tech](https://img.shields.io/badge/🏢_VENTURE-Ariiti_Technologies-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=071126)](https://github.com/AriitiTech)
 &nbsp;
 [![Facebook](https://img.shields.io/badge/📘_FACEBOOK-Ariiti_Technologies-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=071126)](https://www.facebook.com/profile.php?id=61596506150647)
 &nbsp;
@@ -34,6 +34,13 @@
 
 <br/>
 
+<!-- REAL TELEMETRY BADGES -->
+[![Verified Commits](https://img.shields.io/badge/VERIFIED_ACTIVITY-2,855+_COMMITS-00FFC2?style=flat-square&logo=git&logoColor=00FFC2&labelColor=071126)](https://github.com/yihune1234)
+&nbsp;
+[![Public Repositories](https://img.shields.io/badge/REPOSITORIES-23_PUBLIC-00D2FF?style=flat-square&logo=github&logoColor=00D2FF&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
+&nbsp;
+[![Status](https://img.shields.io/badge/STATUS-AVAILABLE_FOR_HIRE-22C55E?style=flat-square&logo=statuspage&logoColor=22C55E&labelColor=071126)](mailto:yihunebelay859@gmail.com)
+&nbsp;
 [![Profile Views](https://komarev.com/ghpvc/?username=yihune1234&label=PROFILE+VIEWS&color=00D2FF&style=flat-square&labelColor=071126)](https://github.com/yihune1234)
 
 </div>
@@ -42,7 +49,19 @@
 
 ---
 
-### 💻 &nbsp;Interactive Developer Console
+### 👨‍💻 &nbsp;Executive Summary & Engineering DNA (First-View Motion Branding)
+
+<div align="center">
+  <a href="https://yihune-software.vercel.app/" target="_blank">
+    <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/profile-card.svg" width="100%" alt="Yihune Belay Sebsibe - Executive Engineering Profile with Motion HUD" />
+  </a>
+</div>
+
+<br/>
+
+---
+
+### 💻 &nbsp;Interactive Developer Console & Real-Time Telemetry
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/terminal.svg" width="100%" alt="Developer Terminal Session" />
@@ -52,41 +71,12 @@
 
 ---
 
-### 👨‍💻 &nbsp;Executive Summary & Engineering DNA
-
-<table width="100%" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/197728600?v=4" width="160" height="160" style="border-radius: 50%; border: 3px solid #00D2FF;" alt="Yihune Belay" />
-      <br/><br/>
-      <a href="https://myportfolio-1-01m7.onrender.com/" target="_blank">
-        <img src="https://img.shields.io/badge/◈_myportfolio--1--01m7.onrender.com-00D2FF?style=flat-square&labelColor=071126" alt="Portfolio" />
-      </a>
-    </td>
-    <td width="20"></td>
-    <td valign="top">
-      <h4>Yihune Belay Sebsibe</h4>
-      <p><strong>Software Engineer | Full-Stack Developer | Technology Entrepreneur</strong> based in Addis Ababa, Ethiopia 🇪🇹. Completing a B.Sc. in <strong>Software Engineering from Haramaya University</strong> and leading engineering initiatives as the Founder of <strong>Ariiti Technologies</strong>.</p>
-      <ul>
-        <li>🚀 <strong>System Architecture:</strong> Specialized in designing high-throughput backend microservices, modular clean architectures, and type-safe full-stack platforms.</li>
-        <li>📱 <strong>Cross-Platform Mobile:</strong> Engineering production mobile applications using React Native and Expo with native sensor integration and offline caching.</li>
-        <li>🛡️ <strong>Core Philosophy:</strong> Strict type safety, clean domain-driven architecture, resilient APIs, and verifiable performance.</li>
-        <li>🌐 <strong>Ventures:</strong> Building <a href="https://github.com/AriitiTech"><strong>Ariiti Technologies</strong></a> — digital commerce, enterprise management tools, and IT infrastructure solutions.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 🌟 &nbsp;Featured Engineering Projects
+### 🌟 &nbsp;Featured Engineering Projects (Real Repositories & Deployments)
 
 <table width="100%" border="0" cellpadding="12" cellspacing="0">
   <tr>
     <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3>🏢 <a href="https://github.com/AriitiTech/Ariiti-Market-Project-Submission">Ariiti Market Platform Ecosystem</a></h3>
+      <h3>🏢 <a href="https://github.com/yihune1234/aritii_rider_app">Ariiti Market Platform Ecosystem</a></h3>
       <p><em>Company Venture / Flagship System</em></p>
       <p>A multi-vendor digital commerce ecosystem connecting buyers, merchants, delivery riders, and platform administrators. Built with microservices architecture, React 18, Vite, TypeScript, and React Native mobile applications.</p>
       <p>
@@ -95,7 +85,7 @@
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Microservices-00D2FF?style=flat-square&logo=cloud&logoColor=black" />
       </p>
-      <p><a href="https://github.com/AriitiTech/Ariiti-Market-Project-Submission"><strong>Explore Central Project Hub ➔</strong></a></p>
+      <p><a href="https://github.com/yihune1234/aritii_rider_app"><strong>Explore Rider Mobile App ➔</strong></a></p>
     </td>
     <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
       <h3>🛡️ <a href="https://github.com/yihune1234/InternshipApplicantManagementAPI">Internship Applicant Management REST API</a></h3>
@@ -112,28 +102,52 @@
   </tr>
   <tr>
     <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3>📦 <a href="https://github.com/yihune1234/Stock-Management-System">Enterprise Stock &amp; Inventory System</a></h3>
-      <p><em>Personal Engineering / Full-Stack Data System</em></p>
-      <p>Production stock tracking and inventory platform built with Node.js, Express, and Prisma ORM on PostgreSQL. Manages production batching, warehouse stock adjustments, automated receipts, and relational data integrity.</p>
+      <h3>🏥 <a href="https://github.com/yihune1234/Pharmacy-Management-System-">Enterprise Pharmacy &amp; Healthcare Management</a></h3>
+      <p><em>Full-Stack Database System / Production Tool</em></p>
+      <p>Comprehensive pharmaceutical inventory and prescriptions tracking system built with PHP and MySQL. Features real-time stock deductions, batch expiration alerts, billing calculations, and relational data auditing.</p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-1A4731?style=flat-square&logo=nodedotjs&logoColor=3ECF8E" />
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
       </p>
-      <p><a href="https://github.com/yihune1234/Stock-Management-System"><strong>Explore Inventory Repository ➔</strong></a></p>
+      <p><a href="https://github.com/yihune1234/Pharmacy-Management-System-"><strong>Explore Pharmacy Repository ➔</strong></a></p>
     </td>
     <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3>🌐 <a href="https://myportfolio-1-01m7.onrender.com/">Interactive Developer Portfolio</a></h3>
-      <p><em>Personal Brand / Deployed Web Application</em></p>
-      <p>Modern developer web platform engineered with TypeScript, React, responsive layouts, interactive project showcases, direct inquiry integration, and production hosting on Render.</p>
+      <h3>🌐 <a href="https://yihune-software.vercel.app/">Official Interactive Developer Portfolio</a></h3>
+      <p><em>Personal Brand / Production Web Application</em></p>
+      <p>Modern developer web platform engineered with TypeScript, React 18, Tailwind CSS, responsive animations, interactive showcases, and live deployments on Vercel &amp; Render.</p>
       <p>
         <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
         <img src="https://img.shields.io/badge/TailwindCSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
       </p>
-      <p><a href="https://myportfolio-1-01m7.onrender.com/"><strong>View Live Website ➔</strong></a></p>
+      <p><a href="https://yihune-software.vercel.app/"><strong>View Live Website ➔</strong></a> &nbsp;|&nbsp; <a href="https://github.com/yihune1234/myportfolio"><strong>Source Code</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
+      <h3>🔄 <a href="https://github.com/yihune1234/datapipeline">High-Throughput Data Pipeline &amp; Integration</a></h3>
+      <p><em>Data Engineering / Asynchronous Stream Processing</em></p>
+      <p>Modular data pipeline processing and transforming structured datasets with asynchronous batching, stream filtering, automated error recovery, and robust API endpoints.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Node.js-1A4731?style=flat-square&logo=nodedotjs&logoColor=3ECF8E" />
+        <img src="https://img.shields.io/badge/Data_Pipeline-00D2FF?style=flat-square&logo=databricks&logoColor=black" />
+      </p>
+      <p><a href="https://github.com/yihune1234/datapipeline"><strong>Explore Data Pipeline ➔</strong></a></p>
+    </td>
+    <td width="50%" valign="top" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
+      <h3>🚗 <a href="https://github.com/yihune1234/Car-rental-system-">Car Rental &amp; Fleet Management Platform</a></h3>
+      <p><em>Full-Stack Commercial Platform</em></p>
+      <p>End-to-end vehicle booking and rental fleet system with reservation workflows, customer contract tracking, fleet availability calendar, and invoice generation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Full_Stack-00D2FF?style=flat-square" />
+        <img src="https://img.shields.io/badge/Fleet_Booking-38BDF8?style=flat-square" />
+        <img src="https://img.shields.io/badge/Relational_DB-336791?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/yihune1234/Car-rental-system-"><strong>Explore Rental Repository ➔</strong></a></p>
     </td>
   </tr>
 </table>
@@ -275,27 +289,27 @@ flowchart TD
 
 ---
 
-### 📊 &nbsp;GitHub Analytics & Live Activity
+### 📊 &nbsp;GitHub Analytics & Live Activity (Real Data & Motion Heatmap)
 
 <div align="center">
 
-<!-- AT A GLANCE METRICS COUNTER -->
+<!-- AT A GLANCE AUTHENTIC METRICS -->
 <table width="100%" border="0" cellpadding="8" cellspacing="0">
   <tr>
     <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#00D2FF; margin:0;">25+</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Active Repositories</p>
+      <h3 style="color:#00FFC2; margin:0;">2,855+</h3>
+      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Verified Commits &amp; Activity</p>
     </td>
     <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#38BDF8; margin:0;">4+</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Backend Frameworks</p>
+      <h3 style="color:#00D2FF; margin:0;">23</h3>
+      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Public Repositories</p>
     </td>
     <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#60A5FA; margin:0;">100%</h3>
-      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Type-Safe Codebases</p>
+      <h3 style="color:#38BDF8; margin:0;">103+</h3>
+      <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Active Coding Days</p>
     </td>
     <td width="25%" align="center" style="border: 1px solid #162E56; border-radius: 8px; background: #071126;">
-      <h3 style="color:#00D2FF; margin:0;">⚡ Live</h3>
+      <h3 style="color:#22C55E; margin:0;">⚡ Live</h3>
       <p style="margin:4px 0 0; color:#94A3B8; font-size:12px;">Open to Opportunities</p>
     </td>
   </tr>
@@ -318,9 +332,9 @@ flowchart TD
 
 <br/><br/>
 
-<!-- GITHUB CONTRIBUTION HEATMAP (RESPONSIVE WRAPPER) -->
+<!-- GITHUB CONTRIBUTION HEATMAP WITH ANIMATED MOTION RUNNER -->
 <div style="overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; border-radius: 10px; margin: 0 auto;">
-  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/snake.svg" width="100%" style="min-width: 760px; max-width: 870px; display: block;" alt="GitHub Contribution Heatmap" />
+  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/snake.svg" width="100%" style="min-width: 760px; max-width: 870px; display: block;" alt="GitHub Contribution Heatmap with Animated Motion" />
 </div>
 
 </div>
@@ -402,7 +416,7 @@ flowchart TD
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-myportfolio--onrender-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=040914&labelColor=071126)](https://myportfolio-1-01m7.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-yihune--software.vercel.app-00D2FF?style=for-the-badge&logo=vercel&logoColor=040914&labelColor=071126)](https://yihune-software.vercel.app/)
 &nbsp;&nbsp;
 [![Email](https://img.shields.io/badge/📧_EMAIL-yihunebelay859@gmail.com-0066FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=071126)](mailto:yihunebelay859@gmail.com)
 &nbsp;&nbsp;

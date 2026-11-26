@@ -2,22 +2,22 @@
   <defs>
     <!-- Background Gradient: Deep Dark Navy -->
     <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050B18" />
-      <stop offset="50%" stop-color="#08142A" />
-      <stop offset="100%" stop-color="#040914" />
+      <stop offset="0%" stop-color="#040915" />
+      <stop offset="50%" stop-color="#071224" />
+      <stop offset="100%" stop-color="#030610" />
     </linearGradient>
 
     <!-- Header Gradient -->
     <linearGradient id="header-bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1E3A" />
-      <stop offset="100%" stop-color="#142C56" />
+      <stop offset="0%" stop-color="#09152B" />
+      <stop offset="100%" stop-color="#122548" />
     </linearGradient>
 
     <!-- Electric Blue Border Glow -->
     <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.8" />
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.85" />
       <stop offset="50%" stop-color="#0066FF" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#00FFC2" stop-opacity="0.85" />
     </linearGradient>
   </defs>
 
@@ -31,13 +31,13 @@
       50%, 100% { opacity: 0; }
     }
     @keyframes livePulse {
-      0%, 100% { fill: #00D2FF; opacity: 1; }
-      50% { fill: #0066FF; opacity: 0.4; }
+      0%, 100% { fill: #00FFC2; opacity: 1; }
+      50% { fill: #0066FF; opacity: 0.35; }
     }
 
     .term-font {
       font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
-      font-size: 13px;
+      font-size: 12.8px;
     }
     .prompt-user { fill: #00D2FF; font-weight: 700; }
     .prompt-at { fill: #64748B; }
@@ -47,13 +47,14 @@
     .cmd-text { fill: #FFFFFF; font-weight: 600; }
     .out-text { fill: #94A3B8; }
     .out-accent { fill: #38BDF8; font-weight: 600; }
-    .out-success { fill: #00D2FF; font-weight: 700; }
+    .out-success { fill: #00FFC2; font-weight: 700; }
     .out-highlight { fill: #BAE6FD; }
     .out-string { fill: #7DD3FC; }
+    .out-metric { fill: #FACC15; font-weight: 700; }
     
     .cursor {
       fill: #00D2FF;
-      animation: blink 1s step-start infinite;
+      animation: blink 0.9s step-start infinite;
     }
     .tab-title {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -67,13 +68,13 @@
     }
 
     /* Staggered Real-Time Animation */
-    .step-1 { animation: lineFadeIn 0.5s ease-out 0.2s forwards; opacity: 0; }
-    .step-2 { animation: lineFadeIn 0.5s ease-out 0.8s forwards; opacity: 0; }
-    .step-3 { animation: lineFadeIn 0.5s ease-out 1.5s forwards; opacity: 0; }
-    .step-4 { animation: lineFadeIn 0.5s ease-out 2.1s forwards; opacity: 0; }
-    .step-5 { animation: lineFadeIn 0.5s ease-out 2.8s forwards; opacity: 0; }
-    .step-6 { animation: lineFadeIn 0.5s ease-out 3.4s forwards; opacity: 0; }
-    .step-7 { animation: lineFadeIn 0.5s ease-out 4.0s forwards; opacity: 0; }
+    .step-1 { animation: lineFadeIn 0.4s ease-out 0.2s forwards; opacity: 0; }
+    .step-2 { animation: lineFadeIn 0.4s ease-out 0.7s forwards; opacity: 0; }
+    .step-3 { animation: lineFadeIn 0.4s ease-out 1.3s forwards; opacity: 0; }
+    .step-4 { animation: lineFadeIn 0.4s ease-out 1.9s forwards; opacity: 0; }
+    .step-5 { animation: lineFadeIn 0.4s ease-out 2.5s forwards; opacity: 0; }
+    .step-6 { animation: lineFadeIn 0.4s ease-out 3.1s forwards; opacity: 0; }
+    .step-7 { animation: lineFadeIn 0.4s ease-out 3.7s forwards; opacity: 0; }
 
     @media (prefers-reduced-motion: reduce) {
       .step-1, .step-2, .step-3, .step-4, .step-5, .step-6, .step-7 {
@@ -98,74 +99,74 @@
 
   <!-- Window Title -->
   <g transform="translate(430, 23)" text-anchor="middle">
-    <text class="tab-title">⚡ yihune@workstation:~ (zsh) — live real-time console</text>
+    <text class="tab-title">⚡ yihune@workstation:~ (zsh) — real-time developer telemetry</text>
   </g>
 
   <!-- Right Branch & Status Indicator -->
   <g transform="translate(710, 11)">
-    <rect width="130" height="18" rx="9" fill="#0A1630" stroke="#1E3A6E" stroke-width="0.8" />
+    <rect width="130" height="18" rx="9" fill="#0A1630" stroke="#00FFC2" stroke-width="0.8" />
     <circle cx="12" cy="9" r="3.5" class="live-dot" />
-    <text x="22" y="12.5" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#E2E8F0">LIVE SESSION</text>
+    <text x="22" y="12.5" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#E2E8F0">LIVE TELEMETRY</text>
   </g>
 
   <!-- Terminal Content Lines -->
-  <g transform="translate(26, 68)" class="term-font">
+  <g transform="translate(26, 66)" class="term-font">
     
     <!-- Step 1: whoami -->
     <g class="step-1">
       <text y="0">
-        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/workspace</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ whoami</tspan>
+        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/yihune1234</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ whoami --verbose</tspan>
       </text>
     </g>
 
     <!-- Step 2: whoami result -->
     <g class="step-2">
       <text y="24" class="out-accent">
-        ➜ Yihune Belay <tspan class="out-text">— Software Engineer | Full-Stack Developer | Technology Entrepreneur 🇪🇹</tspan>
+        ➜ Yihune Belay Sebsibe <tspan class="out-text">— Software Engineer | Full-Stack Architect | Founder @ Ariiti Tech 🇪🇹</tspan>
       </text>
     </g>
 
     <!-- Step 3: status check -->
     <g class="step-3">
-      <text y="58">
-        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/workspace</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ cat current_positioning.json</tspan>
+      <text y="56">
+        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/yihune1234</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ cat live_telemetry.json</tspan>
       </text>
     </g>
 
-    <!-- Step 4: status json -->
+    <!-- Step 4: status json with authentic data -->
     <g class="step-4">
-      <text y="82">
-        <tspan class="out-text">{ </tspan><tspan class="out-highlight">"role"</tspan><tspan class="out-text">: </tspan><tspan class="out-string">"Founder &amp; Lead Engineer @ Ariiti Tech"</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"portfolio"</tspan><tspan class="out-text">: </tspan><tspan class="out-string">"myportfolio-1-01m7.onrender.com"</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"available"</tspan><tspan class="out-text">: </tspan><tspan class="out-success">true</tspan><tspan class="out-text"> }</tspan>
+      <text y="80">
+        <tspan class="out-text">{ </tspan><tspan class="out-highlight">"education"</tspan><tspan class="out-text">: </tspan><tspan class="out-string">"Haramaya Univ (SE)"</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"repos"</tspan><tspan class="out-text">: </tspan><tspan class="out-metric">23</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"verified_commits"</tspan><tspan class="out-text">: </tspan><tspan class="out-metric">"2,855+"</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"portfolio"</tspan><tspan class="out-text">: </tspan><tspan class="out-string">"yihune-software.vercel.app"</tspan><tspan class="out-text">, </tspan><tspan class="out-highlight">"hireable"</tspan><tspan class="out-text">: </tspan><tspan class="out-success">true</tspan><tspan class="out-text"> }</tspan>
       </text>
     </g>
 
     <!-- Step 5: stack check command -->
     <g class="step-5">
-      <text y="116">
-        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/workspace</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ ./verify_engineering_stack.sh</tspan>
+      <text y="112">
+        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/yihune1234</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ ./verify_engineering_stack.sh --all</tspan>
       </text>
     </g>
 
     <!-- Step 6: capabilities list -->
     <g class="step-6">
-      <text y="140">
-        <tspan class="out-success">[✔] WEB PLATFORM:</tspan> <tspan class="out-text">Next.js 15, React 18, TypeScript, Tailwind CSS</tspan>
+      <text y="136">
+        <tspan class="out-success">[✔] WEB PLATFORM:</tspan> <tspan class="out-text">Next.js 15, React 18, TypeScript, Tailwind CSS, Vite</tspan>
       </text>
-      <text y="162">
-        <tspan class="out-success">[✔] MOBILE ENG:</tspan> <tspan class="out-text">React Native, Expo, Cross-Platform Android &amp; iOS</tspan>
+      <text y="158">
+        <tspan class="out-success">[✔] MOBILE ECOSYSTEM:</tspan> <tspan class="out-text">React Native, Expo, Native Sensors, Offline SQLite</tspan>
       </text>
-      <text y="184">
-        <tspan class="out-success">[✔] BACKEND &amp; API:</tspan> <tspan class="out-text">NestJS Clean Architecture, Django REST, Node.js, Laravel 11</tspan>
+      <text y="180">
+        <tspan class="out-success">[✔] BACKEND &amp; APIS:</tspan> <tspan class="out-text">NestJS Clean Architecture, Django REST, Node.js, Prisma ORM</tspan>
       </text>
-      <text y="206">
-        <tspan class="out-success">[✔] DATA &amp; CACHE:</tspan> <tspan class="out-text">PostgreSQL (ACID), Prisma ORM, MongoDB, Redis</tspan>
+      <text y="202">
+        <tspan class="out-success">[✔] PERSISTENCE &amp; CLOUD:</tspan> <tspan class="out-text">PostgreSQL (ACID), MySQL, MongoDB, Docker, GitHub Actions</tspan>
       </text>
     </g>
 
     <!-- Step 7: final active command line with blinking cursor -->
     <g class="step-7">
-      <text y="242">
-        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/workspace</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ ./build_future.sh --venture="Ariiti Tech"</tspan><tspan class="cursor"> █</tspan>
+      <text y="240">
+        <tspan class="prompt-user">yihune</tspan><tspan class="prompt-at">@</tspan><tspan class="prompt-host">dev-cloud</tspan> <tspan class="prompt-dir">~/yihune1234</tspan> <tspan class="prompt-git">‹main›</tspan> <tspan class="cmd-text">$ ./deploy_venture.sh --org="Ariiti Technologies" --status="LIVE"</tspan><tspan class="cursor"> █</tspan>
       </text>
     </g>
 
