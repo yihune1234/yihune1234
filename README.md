@@ -29,7 +29,7 @@
 &nbsp;
 [![Telegram](https://img.shields.io/badge/💬_TELEGRAM-@aritiiteck-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=071126)](https://t.me/aritiiteck)
 &nbsp;
-[![Location](https://img.shields.io/badge/📍_ETHIOPIA-ADDIS_ABABA-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=60A5FA&labelColor=071126)](https://github.com/yihune1234)
+[![Location](https://img.shields.io/badge/📍_ETHIOPIA-EASTERN_ETHIOPIA-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=60A5FA&labelColor=071126)](https://github.com/yihune1234)
 
 <br/>
 

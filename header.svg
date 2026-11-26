@@ -218,7 +218,7 @@
     <circle cx="0" cy="0" r="4" fill="#EF4444" opacity="0.85" />
     <circle cx="13" cy="0" r="4" fill="#F59E0B" opacity="0.85" />
     <circle cx="26" cy="0" r="4" fill="#00FFC2" opacity="0.85" />
-    <text x="42" y="3.5" class="hud-meta">yihune@addis-ababa:~/workspace</text>
+    <text x="42" y="3.5" class="hud-meta">yihune@eastern-ethiopia:~/workspace</text>
   </g>
 
   <!-- Top Right Live Status Pill -->
@@ -278,7 +278,7 @@
 
     <!-- Academic & Venture Subtitle -->
     <text x="0" y="124" class="sub-role">B.Sc. Software Engineering @ Haramaya University  ·  Founder @ <tspan fill="#00D2FF">Ariiti Technologies</tspan></text>
-    <text x="0" y="144" class="sub-meta">📍 Addis Ababa, Ethiopia 🇪🇹  ·  Clean Architecture, Scalable REST APIs &amp; Cross-Platform Mobile</text>
+    <text x="0" y="144" class="sub-meta">📍 Eastern Ethiopia 🇪🇹  ·  Clean Architecture, Scalable REST APIs &amp; Cross-Platform Mobile</text>
 
     <!-- Verified Metrics Row -->
     <g transform="translate(0, 160)">
@@ -341,5 +341,5 @@
 
   <!-- Bottom Coordinates & Portfolio Link -->
   <text x="34" y="254" class="hud-meta">PORTFOLIO: yihune-software.vercel.app</text>
-  <text x="886" y="254" text-anchor="end" class="hud-meta">LAT: 9.0300° N · LON: 38.7400° E (EAT / UTC+3)</text>
+  <text x="886" y="254" text-anchor="end" class="hud-meta">LAT: 9.4100° N · LON: 42.0400° E (EAT / UTC+3)</text>
 </svg>
