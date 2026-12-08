@@ -61,22 +61,23 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 ### 📊 Real-Time GitHub Activity
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=dark&hide_border=true&bg_color=071126&text_color=CBD5E1&icon_color=00D2FF&border_color=1E3A6E" alt="GitHub Stats" />
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&bg_color=071126&title_color=00D2FF&text_color=CBD5E1&border_color=1E3A6E&hide_border=true" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/yihune1234?style=for-the-badge&label=Followers&color=00D2FF&labelColor=071126)](https://github.com/yihune1234?tab=followers)
+&nbsp;
+[![Public Repos](https://img.shields.io/github/public-repos/yihune1234?style=for-the-badge&label=Public%20Repos&color=00D2FF&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
+&nbsp;
+[![GitHub Commits](https://img.shields.io/github/commit-activity/y/yihune1234/yihune1234?style=for-the-badge&label=Commits%20This%20Year&color=00D2FF&labelColor=071126)](https://github.com/yihune1234)
+&nbsp;
+[![Profile Views](https://komarev.com/ghpvc/?username=yihune1234&label=Profile%20Views&color=00D2FF&style=for-the-badge&labelColor=071126)](https://github.com/yihune1234)
+
+</div>
 
 <br/>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yihune1234&theme=github-dark&hide_border=true&area=true&custom_title=Real-Time%20Contributions" alt="Real-Time Contribution Graph" />
+<img src="https://ghchart.rshah.org/yihune1234" alt="Real-Time Contribution Graph" />
 
 </div>
 
