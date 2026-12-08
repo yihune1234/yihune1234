@@ -74,8 +74,10 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 <br/>
 
-<div style="overflow-x: auto; max-width: 100%; margin: 0 auto;">
-  <img src="https://raw.githubusercontent.com/yihune1234/yihune1234/main/snake.svg" width="100%" alt="GitHub Contribution Heatmap" />
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yihune1234&theme=github-dark&hide_border=true&area=true&custom_title=Real-Time%20Contributions" alt="Real-Time Contribution Graph" />
+
 </div>
 
 <br/>
