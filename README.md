@@ -37,20 +37,18 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
       <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
     </td>
     <td width="33%" valign="top" align="center">
       <b>Backend</b><br/>
       <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
     </td>
     <td width="33%" valign="top" align="center">
-      <b>Data &amp; DevOps</b><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+      <b>DevOps &amp; Tools</b><br/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
     </td>
@@ -61,53 +59,7 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 ---
 
-
-### 🌟 Featured Projects
-
-<table width="100%" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h3>🏢 Ariiti Market Platform</h3>
-      <p><em>Flagship multi-vendor commerce ecosystem</em></p>
-      <p>Microservices architecture connecting buyers, merchants, riders, and admins. React 18, Vite, TypeScript, React Native mobile apps.</p>
-      <p>
-        <a href="https://github.com/yihune1234/aritii_rider_app"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h3>🛡️ Internship Management API</h3>
-      <p><em>Production-ready Clean Architecture backend</em></p>
-      <p>RESTful API with NestJS, Prisma ORM, JWT auth, RBAC, DTO validation, and Swagger/OpenAPI docs.</p>
-      <p>
-        <a href="https://github.com/yihune1234/InternshipApplicantManagementAPI"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h3>🏥 Pharmacy &amp; Healthcare System</h3>
-      <p><em>Full-stack inventory &amp; prescription tracking</em></p>
-      <p>Pharmaceutical stock management, expiration alerts, billing, and relational auditing. PHP, MySQL, Bootstrap.</p>
-      <p>
-        <a href="https://github.com/yihune1234/Pharmacy-Management-System-"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h3>🌐 Personal Portfolio</h3>
-      <p><em>Engineering portfolio &amp; blog platform</em></p>
-      <p>Next.js 15, Tailwind CSS, responsive design, project showcase, and contact integration.</p>
-      <p>
-        <a href="https://yihune-software.vercel.app/"><strong>View Live →</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 📊 GitHub Activity
+### 📊 Real-Time GitHub Activity
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
   <tr>
@@ -130,62 +82,7 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 ---
 
-
-### 🎯 Current Focus & Goals
-
-<table width="100%" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h4>📱 Mobile Architecture</h4>
-      <ul>
-        <li>React Native New Architecture (Fabric, TurboModules)</li>
-        <li>Offline-first with SQLite &amp; local storage</li>
-        <li>Native push notifications &amp; deep-linking</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h4>☁️ Backend &amp; DevOps</h4>
-      <ul>
-        <li>Clean Architecture, DDD, CQRS with NestJS</li>
-        <li>Event-driven: Redis Streams, Celery, RabbitMQ</li>
-        <li>Docker, GitHub Actions CI/CD, Linux hardening</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 🤝 Open Source Contributions
-
-<table width="100%" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h4>📥 Contributed To</h4>
-      <ul>
-        <li>Reviewed &amp; fixed issues in community React Native libraries</li>
-        <li>Documentation improvements for open-source backend frameworks</li>
-        <li>Bug fixes in public npm packages</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top" style="border: 1px solid #1E3A6E; border-radius: 10px; background: #071126;">
-      <h4>🏆 Achievements</h4>
-      <ul>
-        <li>Founder &amp; Lead Engineer @ Ariiti Technologies</li>
-        <li>B.Sc. Software Engineering @ Haramaya University</li>
-        <li>Open-source advocate &amp; community contributor</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 📫 Connect & Collaborate
+### 📫 Connect
 
 Open to **Software Engineering Roles**, **Enterprise Consulting**, and **Technology Partnerships**.
 
@@ -203,4 +100,4 @@ Open to **Software Engineering Roles**, **Enterprise Consulting**, and **Technol
 
 <br/>
 
-> *"Turning complex system challenges into elegant, resilient software architectures that deliver real-world impact."* ⚡
+> *"Turning complex system challenges into elegant, resilient software architectures."* ⚡
