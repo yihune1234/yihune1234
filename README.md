@@ -83,45 +83,11 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 <br/>
 
-<div align="center">
-
-[![Top Language: TypeScript](https://img.shields.io/badge/Top_Lang-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=071126)](https://github.com/yihune1234?tab=repositories)
-
-</div>
-
-<br/>
-
 ---
 
 ### 📫 Connect
 
 Open to **Software Engineering Roles**, **Enterprise Consulting**, and **Technology Partnerships**.
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-yihune--software.vercel.app-00D2FF?style=for-the-badge&logo=vercel&logoColor=040914&labelColor=071126)](https://yihune-software.vercel.app/)
-&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/✉️_EMAIL-yihunebelay859@gmail.com-0066FF?style=for-the-badge&logo=gmail&logoColor=fff&labelColor=071126)](mailto:yihunebelay859@gmail.com)
-&nbsp;&nbsp;
-[![Ariiti Tech](https://img.shields.io/badge/🏢_ARIITI_TECH-GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=071126)](https://github.com/AriitiTech)
-&nbsp;&nbsp;
-[![Telegram](https://img.shields.io/badge/💬_TELEGRAM-@aritiiteck-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=071126)](https://t.me/aritiiteck)
-
-</div>
 
 <br/>
 
