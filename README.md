@@ -1,13 +1,6 @@
-<div align="center">
-
-# Yihune Belay Sebsibe
-**Software Engineer | Full-Stack Architect | Founder @ Ariiti Technologies**
-
-B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
-
-</div>
-
-<br/>
+<p align="center">
+  <img src="header.svg" alt="Yihune Belay Sebsibe — Developer, Real Computer Systems, Business Operator" width="100%" />
+</p>
 
 <div align="center">
 
@@ -20,6 +13,88 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 [![Telegram](https://img.shields.io/badge/💬_TELEGRAM-@aritiiteck-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=071126)](https://t.me/aritiiteck)
 &nbsp;
 [![Location](https://img.shields.io/badge/📍_ETHIOPIA-EASTERN-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=60A5FA&labelColor=071126)](https://www.google.com/maps/search/?api=1&query=Ethiopia)
+
+</div>
+
+<br/>
+
+---
+
+### 🧭 Who I Am
+
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <b>💻 Developer</b><br/><br/>
+      Full-stack engineer shipping production apps with <b>Next.js</b>, <b>React</b>, <b>React Native</b>, <b>TypeScript</b>, <b>NestJS</b> &amp; <b>Django</b> — strict type safety and clean architecture.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <b>🖥️ Real Computer Systems</b><br/><br/>
+      Designing resilient backends, <b>PostgreSQL</b> data models, and containerized infra with <b>Docker</b>, <b>Redis</b> &amp; <b>GitHub Actions</b> — not just mockups, but systems that run.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <b>🏢 Business Operator</b><br/><br/>
+      Co-Founder of <b>Ariiti Technologies</b> — multi-vendor commerce, enterprise tooling &amp; IT ventures. Open to consulting, partnerships &amp; engineering leadership.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+### 💡 Currently Working
+
+| Project | Type | Stack |
+| --- | --- | --- |
+| **Ariiti Market Platform** | Multi-vendor commerce ecosystem | React 18 · Vite · TypeScript · React Native |
+| **Internship Applicant REST API** | Production backend | NestJS · Prisma · PostgreSQL · Swagger |
+| **Enterprise Stock & Inventory** | Full-stack data system | Node.js · Express · Prisma · PostgreSQL |
+| **Developer Portfolio** | Personal brand site | TypeScript · React · Tailwind · Vercel/Render |
+
+<br/>
+
+---
+
+### 🖥️ Workspace & Daily Stack
+
+| | |
+| --- | --- |
+| **Editor** | VS Code + Neovim |
+| **OS** | Linux / Windows |
+| **Languages daily** | TypeScript · Python · SQL |
+| **Infra** | Docker · GitHub Actions · Nginx · Redis |
+| **Design** | Figma · Tailwind CSS |
+
+<br/>
+
+---
+
+### 🐍 Contribution Snake
+<i>Self-hosted — generated from your real commit history by GitHub Actions (no third-party uptime dependency).</i>
+
+![Contribution Snake](snake.svg)
+
+<br/>
+
+---
+
+### 📊 Live GitHub Stats
+<i>Rendered in real time from the GitHub API on every visit.</i>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" height="180" alt="Yihune's GitHub stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yihune1234&theme=tokyonight" height="180" alt="Yihune's commit streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&theme=tokyonight" height="180" alt="Top languages" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yihune1234&theme=tokyonight&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -54,51 +129,6 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
     </td>
   </tr>
 </table>
-
-<br/>
-
----
-
-### 🐍 Contribution Snake
-
-Self-hosted, generated daily by GitHub Actions (no third-party uptime dependency).
-
-![Contribution Snake](snake.svg)
-
-<br/>
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/yihune1234?style=for-the-badge&label=Followers&color=00D2FF&labelColor=071126&logo=github&logoColor=fff)](https://github.com/yihune1234?tab=followers)
-&nbsp;
-[![Public Repos](https://img.shields.io/github/public-repos/yihune1234?style=for-the-badge&label=Public%20Repos&color=00FFC2&labelColor=071126&logo=github&logoColor=fff)](https://github.com/yihune1234?tab=repositories)
-&nbsp;
-[![Commits This Year](https://img.shields.io/github/commit-activity/y/yihune1234/yihune1234?style=for-the-badge&label=Commits%20This%20Year&color=38BDF8&labelColor=071126&logo=git&logoColor=fff)](https://github.com/yihune1234)
-&nbsp;
-[![Profile Views](https://komarev.com/ghpvc/?username=yihune1234&label=Profile%20Views&color=00D2FF&style=for-the-badge&labelColor=071126)](https://github.com/yihune1234)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/yihune1234" alt="GitHub Contribution Heatmap" width="100%" />
-
-</div>
-
-<br/>
-
----
-
-### 🚀 Featured Projects
-
-- **[Ariiti Technologies](https://github.com/AriitiTech)** — Multi-vendor commerce ecosystem, enterprise tooling, and IT ventures.
-- **[myportfolio](https://github.com/yihune1234/myportfolio)** — Full-stack developer portfolio: React + TypeScript + Node.js + MongoDB, with a Capacitor-powered Android app.
 
 <br/>
 
