@@ -34,7 +34,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <b>🏢 Business Operator</b><br/><br/>
-      Founder of <b>Ariiti Technologies</b> — multi-vendor commerce, enterprise tooling &amp; IT ventures. Open to consulting, partnerships &amp; engineering leadership.
+      Co-Founder of <b>Ariiti Technologies</b> — multi-vendor commerce, enterprise tooling &amp; IT ventures. Open to consulting, partnerships &amp; engineering leadership.
     </td>
   </tr>
 </table>
