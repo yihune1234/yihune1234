@@ -19,7 +19,7 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 &nbsp;
 [![Telegram](https://img.shields.io/badge/💬_TELEGRAM-@aritiiteck-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=071126)](https://t.me/aritiiteck)
 &nbsp;
-[![Location](https://img.shields.io/badge/📍_ETHIOPIA-EASTERN-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=60A5FA&labelColor=071126)](https://github.com/yihune1234)
+[![Location](https://img.shields.io/badge/📍_ETHIOPIA-EASTERN-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=60A5FA&labelColor=071126)](https://www.google.com/maps/search/?api=1&query=Ethiopia)
 
 </div>
 
@@ -59,7 +59,17 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 ---
 
-### 📊 Real-Time GitHub Activity
+### 🐍 Contribution Snake
+
+Self-hosted, generated daily by GitHub Actions (no third-party uptime dependency).
+
+![Contribution Snake](snake.svg)
+
+<br/>
+
+---
+
+### 📊 GitHub Activity
 
 <div align="center">
 
@@ -77,9 +87,18 @@ B.Sc. Software Engineering @ Haramaya University · Eastern Ethiopia 🇪🇹
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/yihune1234" alt="Real-Time Contribution Heatmap" width="100%" />
+<img src="https://ghchart.rshah.org/yihune1234" alt="GitHub Contribution Heatmap" width="100%" />
 
 </div>
+
+<br/>
+
+---
+
+### 🚀 Featured Projects
+
+- **[Ariiti Technologies](https://github.com/AriitiTech)** — Multi-vendor commerce ecosystem, enterprise tooling, and IT ventures.
+- **[myportfolio](https://github.com/yihune1234/myportfolio)** — Full-stack developer portfolio: React + TypeScript + Node.js + MongoDB, with a Capacitor-powered Android app.
 
 <br/>
 

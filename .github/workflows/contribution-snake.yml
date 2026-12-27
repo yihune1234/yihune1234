@@ -1,0 +1,41 @@
+# Generates a contribution "snake" graph and commits the SVG back into the repo.
+# This replaces the previous no-op `blank.yml` workflow (which only printed
+# "Hello, world!" and consumed Actions minutes on every push with no value).
+#
+# Triggers:
+#   - daily at midnight UTC (schedule)
+#   - manually from the Actions tab (workflow_dispatch)
+# NOTE: intentionally NOT triggered on `push`, otherwise the commit made by this
+# job would re-trigger the workflow and create an infinite loop.
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            snake.svg
+            snake-dark.svg?palette=github-dark
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add snake.svg snake-dark.svg
+          git commit -m "chore: update contribution snake" || echo "No changes to commit"
+          git push
