@@ -67,7 +67,7 @@
 | | |
 | --- | --- |
 | **Editor** | VS Code + Neovim |
-| **OS** | Linux (hardened) / macOS |
+| **OS** | Linux / Windows |
 | **Languages daily** | TypeScript · Python · SQL |
 | **Infra** | Docker · GitHub Actions · Nginx · Redis |
 | **Design** | Figma · Tailwind · brand system below |
