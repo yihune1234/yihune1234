@@ -41,6 +41,70 @@
 
 <br/>
 
+<p align="center">
+  <img src="developer.svg" alt="Developer at a computer building real systems" width="100%" />
+</p>
+
+<br/>
+
+---
+
+### 💡 Currently Working
+
+| Project | Type | Stack |
+| --- | --- | --- |
+| **Ariiti Market Platform** | Multi-vendor commerce ecosystem | React 18 · Vite · TypeScript · React Native |
+| **Internship Applicant REST API** | Production backend | NestJS · Prisma · PostgreSQL · Swagger |
+| **Enterprise Stock & Inventory** | Full-stack data system | Node.js · Express · Prisma · PostgreSQL |
+| **Developer Portfolio** | Personal brand site | TypeScript · React · Tailwind · Vercel/Render |
+
+<br/>
+
+---
+
+### 🖥️ Workspace & Daily Stack
+
+| | |
+| --- | --- |
+| **Editor** | VS Code + Neovim |
+| **OS** | Linux (hardened) / macOS |
+| **Languages daily** | TypeScript · Python · SQL |
+| **Infra** | Docker · GitHub Actions · Nginx · Redis |
+| **Design** | Figma · Tailwind · brand system below |
+
+<br/>
+
+---
+
+### 🎨 Branding — Ariiti Technologies
+
+<p align="center">
+  <img src="brand.svg" alt="Ariiti Technologies brand mark and palette" width="100%" />
+</p>
+
+<br/>
+
+---
+
+### 🕹️ Creative & Games
+
+<p align="center">
+  <img src="arcade.svg" alt="Creative play and build accent" width="100%" />
+</p>
+
+> Code is serious — but I build playful things too. Side projects, game-jams, and creative coding keep the engineering sharp.
+
+<br/>
+
+---
+
+### 🐍 Contribution Snake
+<i>Self-hosted — generated from your real commit history by GitHub Actions (no third-party uptime dependency).</i>
+
+![Contribution Snake](snake.svg)
+
+<br/>
+
 ---
 
 ### 📊 Live GitHub Stats
@@ -61,15 +125,6 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=yihune1234&theme=tokyonight&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
-
-<br/>
-
----
-
-### 🐍 Contribution Snake
-<i>Self-hosted — generated from your real commit history by GitHub Actions (no third-party uptime dependency).</i>
-
-![Contribution Snake](snake.svg)
 
 <br/>
 
