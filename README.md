@@ -41,12 +41,6 @@
 
 <br/>
 
-<p align="center">
-  <img src="developer.svg" alt="Developer at a computer building real systems" width="100%" />
-</p>
-
-<br/>
-
 ---
 
 ### 💡 Currently Working
@@ -70,29 +64,7 @@
 | **OS** | Linux / Windows |
 | **Languages daily** | TypeScript · Python · SQL |
 | **Infra** | Docker · GitHub Actions · Nginx · Redis |
-| **Design** | Figma · Tailwind · brand system below |
-
-<br/>
-
----
-
-### 🎨 Branding — Ariiti Technologies
-
-<p align="center">
-  <img src="brand.svg" alt="Ariiti Technologies brand mark and palette" width="100%" />
-</p>
-
-<br/>
-
----
-
-### 🕹️ Creative & Games
-
-<p align="center">
-  <img src="arcade.svg" alt="Creative play and build accent" width="100%" />
-</p>
-
-> Code is serious — but I build playful things too. Side projects, game-jams, and creative coding keep the engineering sharp.
+| **Design** | Figma · Tailwind CSS |
 
 <br/>
 
