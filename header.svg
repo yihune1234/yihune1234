@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071126"/>
+      <stop offset="50%" stop-color="#0d1b3a"/>
+      <stop offset="100%" stop-color="#071126"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#0a1730"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="600" cy="160" r="300" fill="#00D2FF" opacity="0.05"/>
+
+  <!-- Real computer / laptop showing code -->
+  <g transform="translate(90,55)">
+    <rect x="0" y="0" width="260" height="160" rx="12" fill="#040914" stroke="#1b2c4d" stroke-width="2"/>
+    <rect x="12" y="12" width="236" height="136" rx="6" fill="url(#screen)"/>
+    <!-- code lines -->
+    <rect x="28" y="30" width="90"  height="8" rx="4" fill="#38BDF8"/>
+    <rect x="28" y="48" width="150" height="8" rx="4" fill="#60A5FA"/>
+    <rect x="48" y="66" width="120" height="8" rx="4" fill="#22D3EE"/>
+    <rect x="48" y="84" width="90"  height="8" rx="4" fill="#818CF8"/>
+    <rect x="28" y="102" width="170" height="8" rx="4" fill="#34D399"/>
+    <rect x="28" y="120" width="70"  height="8" rx="4" fill="#F472B6"/>
+    <!-- laptop base -->
+    <rect x="-14" y="160" width="288" height="14" rx="6" fill="#11203c"/>
+    <rect x="96" y="174" width="68" height="8" rx="4" fill="#0a1730"/>
+  </g>
+
+  <!-- Identity text -->
+  <text x="420" y="118" fill="#E6F1FF" font-size="44" font-weight="700">Yihune Belay Sebsibe</text>
+  <text x="420" y="156" fill="#7DD3FC" font-size="22" font-weight="600">Software Engineer · Full-Stack Architect · Founder</text>
+  <text x="420" y="186" fill="#94A3B8" font-size="18">B.Sc. Software Engineering · Haramaya University · Ethiopia 🇪🇹</text>
+
+  <!-- Role pills: developer · real computer systems · business operator -->
+  <g font-size="16" font-weight="700">
+    <rect x="420" y="216" width="160" height="42" rx="21" fill="#071126" stroke="#00D2FF" stroke-width="2"/>
+    <text x="500" y="242" fill="#00D2FF" text-anchor="middle">💻 Developer</text>
+
+    <rect x="596" y="216" width="184" height="42" rx="21" fill="#071126" stroke="#38BDF8" stroke-width="2"/>
+    <text x="688" y="242" fill="#38BDF8" text-anchor="middle">🖥️ Real Systems</text>
+
+    <rect x="796" y="216" width="206" height="42" rx="21" fill="#071126" stroke="#34D399" stroke-width="2"/>
+    <text x="899" y="242" fill="#34D399" text-anchor="middle">🏢 Business Operator</text>
+  </g>
+</svg>
