@@ -162,15 +162,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-- **[Ariiti Technologies](https://github.com/AriitiTech)** — Multi-vendor commerce ecosystem, enterprise tooling, and IT ventures.
-- **[myportfolio](https://github.com/yihune1234/myportfolio)** — Full-stack developer portfolio: React + TypeScript + Node.js + MongoDB, with a Capacitor-powered Android app.
-
-<br/>
-
----
-
 ### 📫 Connect
 
 Open to **Software Engineering Roles**, **Enterprise Consulting**, and **Technology Partnerships**.
