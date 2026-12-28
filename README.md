@@ -84,7 +84,19 @@
 | **Longest streak** | 28 days |
 | **Contributions** | see live card below |
 
-![Contribution Snake](snake.svg)
+<br/>
+
+---
+
+### 🖥️ Workspace & Daily Stack
+
+| | |
+| --- | --- |
+| **Editor** | VS Code |
+| **OS** | Linux / Windows |
+| **Languages daily** | JavaScript · TypeScript · PHP · Python · SQL |
+| **Backend** | Node.js · PHP · Django · MySQL · MongoDB |
+| **Design** | Figma · HTML/CSS · Tailwind CSS |
 
 <br/>
 
@@ -93,14 +105,23 @@
 ### 📊 Live GitHub Stats
 <i>Rendered in real time from the GitHub API / your real contribution calendar on every visit.</i>
 
-<div align="center">
+> All numbers below are your **real** GitHub data. Both visuals are **self-hosted and animated**, regenerated daily from your actual contribution calendar by GitHub Actions — real-time, no third-party uptime dependency, always accurate.
 
 <img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" height="180" alt="Yihune's GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&theme=tokyonight" height="180" alt="Top languages" />
 
-</div>
+![Contribution Snake](snake.svg)
 
 <br/>
+
+![Contribution Graph](graph.svg)
+
+<br/>
+
+---
+
+### 📊 Live GitHub Stats
+<i>Rendered in real time from the GitHub API on every visit.</i>
 
 <div align="center">
 
