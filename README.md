@@ -57,37 +57,15 @@
 
 ---
 
-### 🐍 Real Contributions
+### 🐍 Contributions
 
-> All numbers below are your **real** GitHub data. Both visuals are **self-hosted and animated**, regenerated daily from your actual contribution calendar by GitHub Actions — real-time, no third-party uptime dependency, always accurate.
-
-| Real Stat | Value |
-| --- | --- |
-| **Active days (last year)** | 190 |
-| **Longest streak** | 28 days |
-| **Current streak** | 2 days |
+My contribution activity over the past year, regenerated automatically by GitHub Actions.
 
 ![Contribution Snake](snake.svg)
 
 <br/>
 
 ![Contribution Graph](graph.svg)
-
-<br/>
-
----
-
-### 📊 GitHub Stats
-
-I design, build, and ship real software every day. The figures below are pulled **live from my GitHub account on every visit** — total contributions, repositories, followers, and the languages I work with most — so they always reflect the work I'm actually doing.
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" alt="Live GitHub statistics for yihune1234" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&theme=tokyonight" alt="Most used programming languages" />
-
-</div>
 
 <br/>
 
