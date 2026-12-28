@@ -1,0 +1,55 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1730"/>
+      <stop offset="100%" stop-color="#071126"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#0a1830"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#hbg)"/>
+
+  <!-- soft glow -->
+  <circle cx="600" cy="160" r="150" fill="#0f2b4d" opacity="0.5"/>
+
+  <!-- LEFT: identity -->
+  <text x="70" y="86" fill="#E6F1FF" font-size="40" font-weight="800">Yihune Belay Sebsibe</text>
+  <text x="70" y="120" fill="#38BDF8" font-size="22" font-weight="600">Developer · Real Computer Systems · Business Operator</text>
+  <text x="70" y="156" fill="#94A3B8" font-size="16">Co-Founder, Ariiti Technologies</text>
+  <text x="70" y="250" fill="#7DD3FC" font-size="15" font-weight="600">💻 Developer   🖥️ Real Systems   🏢 Business Operator</text>
+
+  <!-- CENTER: developer at a laptop discussing design -->
+  <!-- laptop base -->
+  <rect x="430" y="210" width="340" height="14" rx="7" fill="#13243f"/>
+  <rect x="450" y="196" width="300" height="18" rx="4" fill="#1b2c4d"/>
+  <!-- screen -->
+  <rect x="458" y="120" width="284" height="120" rx="10" fill="url(#screen)" stroke="#1b2c4d" stroke-width="3"/>
+  <!-- design mockup on screen -->
+  <rect x="476" y="138" width="90" height="8" rx="3" fill="#38BDF8"/>
+  <rect x="476" y="154" width="60" height="7" rx="3" fill="#60A5FA"/>
+  <rect x="546" y="138" width="70" height="26" rx="5" fill="#22D3EE" opacity="0.8"/>
+  <rect x="476" y="172" width="120" height="7" rx="3" fill="#34D399"/>
+  <rect x="476" y="188" width="100" height="7" rx="3" fill="#818CF8"/>
+  <rect x="476" y="204" width="130" height="6" rx="3" fill="#1b2c4d"/>
+  <!-- designer/developer figure seated -->
+  <circle cx="600" cy="200" r="22" fill="#1f3357" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="580" y="214" width="40" height="30" rx="10" fill="#13243f" stroke="#38BDF8" stroke-width="3"/>
+
+  <!-- RIGHT: two collaborators discussing (seated) -->
+  <!-- person 1 -->
+  <circle cx="900" cy="150" r="26" fill="#1f3357" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="880" y="172" width="42" height="48" rx="12" fill="#13243f" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="876" y="224" width="50" height="26" rx="8" fill="#0e1c33"/>
+  <!-- person 2 -->
+  <circle cx="1020" cy="150" r="26" fill="#1f3357" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="1000" y="172" width="42" height="48" rx="12" fill="#13243f" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="996" y="224" width="50" height="26" rx="8" fill="#0e1c33"/>
+  <!-- chat bubbles (design discussion) -->
+  <path d="M860 120 h120 a12 12 0 0 1 12 12 v34 a12 12 0 0 1 -12 12 h-60 l-18 16 v-16 h-42 a12 12 0 0 1 -12 -12 v-34 a12 12 0 0 1 12 -12 z" fill="#1b2c4d"/>
+  <text x="872" y="148" fill="#7DD3FC" font-size="13">design</text>
+  <text x="872" y="166" fill="#94A3B8" font-size="11">layout · UI</text>
+
+  <text x="600" y="300" fill="#7DD3FC" font-size="15" font-weight="700" text-anchor="middle">Designing &amp; building real computer systems — together.</text>
+</svg>

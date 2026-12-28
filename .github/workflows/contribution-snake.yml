@@ -1,13 +1,15 @@
-# Generates a contribution "snake" graph and commits the SVG back into the repo.
-# This replaces the previous no-op `blank.yml` workflow (which only printed
-# "Hello, world!" and consumed Actions minutes on every push with no value).
+# Generates animated, self-hosted contribution visuals from the REAL GitHub
+# contribution calendar and commits them back into the repo:
+#   - snake.svg  : animated contribution snake (flowing glow + sway)
+#   - graph.svg  : animated contribution heatmap (squares pop in + sweep)
 #
-# Triggers:
-#   - daily at midnight UTC (schedule)
-#   - manually from the Actions tab (workflow_dispatch)
+# Real-time: runs daily at midnight UTC and on manual dispatch, so the visuals
+# always reflect the latest real contribution data. Uses GITHUB_TOKEN to read
+# the contribution calendar (an authenticated request is required).
+#
 # NOTE: intentionally NOT triggered on `push`, otherwise the commit made by this
 # job would re-trigger the workflow and create an infinite loop.
-name: Contribution Snake
+name: Contribution Snake & Graph
 
 on:
   schedule:
@@ -24,18 +26,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate snake SVGs
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            snake.svg
-            snake-dark.svg?palette=github-dark
+      - name: Generate animated contribution visuals
+        run: |
+          python3 scripts/generate_contributions.py
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add snake.svg snake-dark.svg
-          git commit -m "chore: update contribution snake" || echo "No changes to commit"
+          git add snake.svg graph.svg
+          git commit -m "chore: update real animated contribution snake & graph" || echo "No changes to commit"
           git push
