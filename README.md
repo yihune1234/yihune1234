@@ -43,23 +43,6 @@
 
 ---
 
-### 💡 Currently Working
-
-| Project | Stack |
-| --- | --- |
-| **mybot** | JavaScript — chatbot |
-| **Pharmacy Management System** | PHP · MySQL |
-| **Student Contact Management System** | PHP · MySQL |
-| **Event Management System** | PHP |
-| **Car Rental Website** | HTML · CSS |
-| **YihuneBelay Portfolio** | JavaScript · TypeScript |
-| **datapipeline** | JavaScript |
-| **api_integration** | TypeScript |
-
-<br/>
-
----
-
 ### 🖥️ Workspace & Daily Stack
 
 | | |
@@ -76,39 +59,13 @@
 
 ### 🐍 Real Contributions
 
-> All numbers below are your **real** GitHub data. The self-hosted snake is regenerated daily from your actual contribution calendar by GitHub Actions — no third-party uptime dependency, always accurate.
+> All numbers below are your **real** GitHub data. Both visuals are **self-hosted and animated**, regenerated daily from your actual contribution calendar by GitHub Actions — real-time, no third-party uptime dependency, always accurate.
 
 | Real Stat | Value |
 | --- | --- |
-| **Active days (last year)** | 189 |
+| **Active days (last year)** | 190 |
 | **Longest streak** | 28 days |
-| **Contributions** | see live card below |
-
-<br/>
-
----
-
-### 🖥️ Workspace & Daily Stack
-
-| | |
-| --- | --- |
-| **Editor** | VS Code |
-| **OS** | Linux / Windows |
-| **Languages daily** | JavaScript · TypeScript · PHP · Python · SQL |
-| **Backend** | Node.js · PHP · Django · MySQL · MongoDB |
-| **Design** | Figma · HTML/CSS · Tailwind CSS |
-
-<br/>
-
----
-
-### 📊 Live GitHub Stats
-<i>Rendered in real time from the GitHub API / your real contribution calendar on every visit.</i>
-
-> All numbers below are your **real** GitHub data. Both visuals are **self-hosted and animated**, regenerated daily from your actual contribution calendar by GitHub Actions — real-time, no third-party uptime dependency, always accurate.
-
-<img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" height="180" alt="Yihune's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&theme=tokyonight" height="180" alt="Top languages" />
+| **Current streak** | 2 days |
 
 ![Contribution Snake](snake.svg)
 
@@ -120,12 +77,15 @@
 
 ---
 
-### 📊 Live GitHub Stats
-<i>Rendered in real time from the GitHub API on every visit.</i>
+### 📊 GitHub Stats
+
+I design, build, and ship real software every day. The figures below are pulled **live from my GitHub account on every visit** — total contributions, repositories, followers, and the languages I work with most — so they always reflect the work I'm actually doing.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yihune1234&theme=tokyonight&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=yihune1234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" alt="Live GitHub statistics for yihune1234" />
+<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yihune1234&layout=compact&theme=tokyonight" alt="Most used programming languages" />
 
 </div>
 
